@@ -18,7 +18,7 @@ title: "이용약관 / Terms of Service"
 
 ## 3. 평생 이용권
 
-- 프로는 "평생 이용권" 한 가지로, Google Play에서 한 번 결제합니다. 정기 결제(구독)가 아니며, 추가 결제는 없습니다.
+- 프로는 "평생 이용권" 한 가지로, Google Play에서 한 번 결제합니다. 정기 결제(구독)가 아니며, 프로 기능에는 추가 결제가 없습니다. 다른 회사 서비스를 이용하는 비용은 포함되지 않습니다.
 - 평생 이용권은 결제한 Google 계정에 묶입니다. 운영자가 NoteMap을 제공하는 동안, 그 계정으로 앱을 쓰는 기기에서 프로 기능을 쓸 수 있습니다. 기기를 바꾸거나 앱을 다시 설치하면 프로 화면의 "구매 내역 다시 확인"으로 복원합니다.
 - "평생"은 구매자의 평생이 아니라 NoteMap이 제공되는 기간을 말합니다. 운영자가 NoteMap의 제공을 끝낼 때는 적어도 90일 전에 앱 안이나 스토어 페이지에 알립니다. 이미 설치한 앱과 기기 안의 노트는 그 뒤에도 남지만, 업데이트와 지원은 끝납니다.
 - 평생 이용권은 다른 계정으로 넘기거나 팔 수 없습니다.
@@ -75,7 +75,7 @@ title: "이용약관 / Terms of Service"
 
 - **Who we are.** NoteMap is provided by NoteMap, a business registered in Korea and represented by HYUNWOO KIM ("we"). Installing and using the app means you accept these terms.
 - **Free and Pro.** Reading, highlights, cards, maps, handwriting, review with reminders, and backup are free. The free version allows 5 notebooks and 20 review cards a day, practice included. Pro removes both limits and adds text recognition, export, automatic backup and card links.
-- **Lifetime purchase.** Pro is one lifetime purchase made through Google Play. It is not a subscription and there are no further payments. It is tied to the Google account that paid and can't be transferred or sold. "Lifetime" means as long as we provide NoteMap, not your lifetime. If we end NoteMap we give at least 90 days' notice in the app or on the store page. The installed app and the notes on your device stay, but updates and support end.
+- **Lifetime purchase.** Pro is one lifetime purchase made through Google Play. It is not a subscription, and Pro features need no further payments. Fees for other companies' services are not included. It is tied to the Google account that paid and can't be transferred or sold. "Lifetime" means as long as we provide NoteMap, not your lifetime. If we end NoteMap we give at least 90 days' notice in the app or on the store page. The installed app and the notes on your device stay, but updates and support end.
 - **Ads.** The free version shows an ad at most once a day after you finish a review. When the day's free reviews run out, you can also choose to watch an ad, which adds 10 review cards for that day (once a day). Pro has no ads.
 - **Payment.** Google Play handles payment. We never receive your payment details.
 - **Refunds.** Within 48 hours of buying, ask Google Play for a refund. After that, write to us by email. Under Korean e-commerce law you can also withdraw within 7 days of buying, even if you have used Pro, and email is enough for that. If Pro does not work as advertised, you can withdraw within 3 months of receiving it and within 30 days of learning of the problem. We refund through Google Play within 3 business days and charge no penalty. After a refund, Pro turns off for that account, and your notes stay.
