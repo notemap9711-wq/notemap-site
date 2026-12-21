@@ -4,6 +4,14 @@ title: "이용약관 / Terms of Service"
 
 # NoteMap 이용약관
 
+**이용약관 변경 안내 (2026년 12월 22일)**
+
+2026년 12월 30일부터 이용약관 2항이 바뀝니다. 프로 기능에 그림 문제 만들기와 고치기를 추가합니다. 그림 문제를 복습하거나 가리개를 지우는 것은 무료입니다. 두 칸 보기와 문서 탭은 태블릿에서 쓸 수 있다고 명시합니다. 가격과 기존 무료 기능은 그대로입니다.
+
+| 변경 전 | 변경 후 |
+|---|---|
+| 글자 인식, 내보내기, 자동 백업, 카드 잇기, 두 칸 보기, 문서 탭, Google Drive 동기화, 여백 메모 쓰기 | 글자 인식, 내보내기, 자동 백업, 카드 잇기, **태블릿에서 쓰는 두 칸 보기와 문서 탭**, Google Drive 동기화, 여백 메모 쓰기, **그림 문제 만들기와 고치기** |
+
 **시행일:** 2026년 12월 18일
 
 변경 공지 2026-12-11: 프로 기능에 두 칸 보기, 문서 탭, Google Drive 동기화가 더해졌습니다.
@@ -74,6 +82,14 @@ title: "이용약관 / Terms of Service"
 # NoteMap Terms of Service (summary)
 
 > The Korean text above is the binding version. This is a plain-English summary for users outside Korea.
+
+**Changes to our terms (December 22, 2026)**
+
+Section 2 changes on December 30, 2026. Creating and editing picture questions will be a Pro feature. You can review picture questions and remove the covers for free. The terms will specify that two panes and document tabs are available on tablets. Prices and existing free features stay the same.
+
+| Before | After |
+|---|---|
+| Text recognition, export, automatic backup, card links, two panes, document tabs, Google Drive sync and the ability to write margin notes | Text recognition, export, automatic backup, card links, **two panes and document tabs on tablets**, Google Drive sync, writing margin notes, and **creating and editing picture questions** |
 
 **Effective date:** December 18, 2026
 
