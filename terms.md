@@ -4,19 +4,15 @@ title: "이용약관 / Terms of Service"
 
 # NoteMap 이용약관
 
-**이용약관 변경 안내 (2026년 12월 22일)**
-
-2026년 12월 30일부터 이용약관 2항이 바뀝니다. 프로 기능에 그림 문제 만들기와 고치기, 목차로 맵 시작하기를 추가합니다. 그림 문제를 복습하거나 가리개를 지우는 것은 무료입니다. 두 칸 보기와 문서 탭은 태블릿에서 쓸 수 있다고 명시합니다. 가격과 기존 무료 기능은 그대로입니다.
-
-| 변경 전 | 변경 후 |
-|---|---|
-| 글자 인식, 내보내기, 자동 백업, 카드 잇기, 두 칸 보기, 문서 탭, Google Drive 동기화, 여백 메모 쓰기 | 글자 인식, 내보내기, 자동 백업, 카드 잇기, **태블릿에서 쓰는 두 칸 보기와 문서 탭**, Google Drive 동기화, 여백 메모 쓰기, **그림 문제 만들기와 고치기, 목차로 맵 시작하기** |
-
-**시행일:** 2026년 12월 18일
+**시행일:** 2026년 12월 30일
 
 변경 공지 2026-12-11: 프로 기능에 두 칸 보기, 문서 탭, Google Drive 동기화가 더해졌습니다.
 
 변경 공지 2026-12-15: 프로의 Google Drive 동기화를 2항에 명시하고 여백 메모 쓰기를 프로 기능에 추가했습니다. 여백 메모에 관한 변경만 2026년 12월 22일부터 시행합니다.
+
+변경 공지 2026-12-22: 프로 기능에 그림 문제 만들기와 고치기, 목차로 맵 시작하기를 추가하고, 두 칸 보기와 문서 탭은 태블릿에서 쓸 수 있다고 명시했습니다. 2026년 12월 30일부터 시행합니다.
+
+변경 공지 2026-12-23: 목차가 없는 PDF에서 인쇄된 목차 쪽을 읽는 자동 목차를 프로 기능에 추가했습니다. 목차로 맵 시작하기는 계속 프로 기능입니다. 글자 인식은 무료로 바뀌었습니다. 2026년 12월 30일부터 시행합니다.
 
 ## 1. 이 약관에 대해
 
@@ -24,9 +20,9 @@ title: "이용약관 / Terms of Service"
 
 ## 2. 무료 기능과 프로
 
-앱의 읽기, 밑줄, 카드, 맵, 필기, 복습과 복습 알림, 백업은 무료입니다. 무료판에서는 노트를 5개까지, 복습은 연습을 합쳐 하루 20장까지 쓸 수 있습니다. "프로"에서는 노트 개수와 복습에 제한이 없고, 글자 인식, 내보내기, 자동 백업, 카드 잇기, 두 칸 보기, 문서 탭, Google Drive 동기화, 여백 메모 쓰기를 이용할 수 있습니다. 이미 작성한 여백 메모는 무료판에서도 읽고 지울 수 있습니다. 프로에 들어 있는 기능과 가격은 앱의 프로 화면과 Google Play에 표시됩니다.
+앱의 읽기, 밑줄, 카드, 맵, 필기, 스캔한 쪽과 그림 속 글자 인식, 복습과 복습 알림, 백업은 무료입니다. 무료판에서는 노트를 5개까지, 복습은 연습을 합쳐 하루 20장까지 쓸 수 있습니다. "프로"에서는 노트 개수와 복습에 제한이 없고, 내보내기, 자동 백업, 카드 잇기, 태블릿에서 쓰는 두 칸 보기와 문서 탭, Google Drive 동기화, 여백 메모 쓰기, 그림 문제 만들기와 고치기, 목차로 맵 시작하기, 목차가 없는 PDF의 인쇄된 목차 쪽을 읽는 자동 목차를 이용할 수 있습니다. 문서에 들어 있는 목차를 여는 것과 이미 만든 맵은 무료입니다. 이미 작성한 여백 메모는 무료판에서도 읽고 지울 수 있습니다. 그림 문제를 복습하거나 가리개를 지우는 것도 무료입니다. 프로에 들어 있는 기능과 가격은 앱의 프로 화면과 Google Play에 표시됩니다.
 
-무료판에는 복습을 마친 뒤 하루 한 번까지 광고가 나옵니다. 하루 무료 복습을 다 쓴 뒤 사용자가 원해서 광고를 보면, 그날 복습할 수 있는 카드가 10장 늘어납니다(하루 한 번). 프로에는 광고가 없습니다.
+무료판에는 복습을 마친 뒤 하루 한 번까지 광고가 나옵니다. 하루 무료 복습을 다 쓴 뒤 볼 수 있는 광고가 있을 때 사용자가 원해서 광고를 보면, 그날 복습할 수 있는 카드가 10장 늘어납니다(하루 한 번). 프로에는 광고가 없습니다.
 
 ## 3. 평생 이용권
 
@@ -46,7 +42,7 @@ title: "이용약관 / Terms of Service"
 
 ## 5. 미성년자
 
-앱은 만 16세 이상을 대상으로 합니다. 만 19세 미만은 미성년자입니다(민법 제4조). 미성년자가 법정대리인의 동의 없이 구매한 경우, 미성년자 본인이나 법정대리인이 그 계약을 취소할 수 있습니다(전자상거래법 제13조 제3항, 민법 제5조). 문의 메일로 취소를 요청하면 환불합니다. Google Play의 자녀 보호 기능으로 구매 전에 승인을 받게 할 수 있습니다.
+앱은 어린이를 대상으로 만들지 않았습니다. 만 14세 미만은 법정대리인의 동의를 받고 사용해 주세요. 만 19세 미만은 미성년자입니다(민법 제4조). 미성년자가 법정대리인의 동의 없이 구매한 경우, 미성년자 본인이나 법정대리인이 그 계약을 취소할 수 있습니다(전자상거래법 제13조 제3항, 민법 제5조). 문의 메일로 취소를 요청하면 환불합니다. Google Play의 자녀 보호 기능으로 구매 전에 승인을 받게 할 수 있습니다.
 
 ## 6. 노트와 데이터
 
@@ -63,7 +59,7 @@ title: "이용약관 / Terms of Service"
 
 - 문의: notemap9711@gmail.com
 - 분쟁이 생기면 먼저 메일로 협의합니다. 협의가 안 되면 한국소비자원이나 콘텐츠분쟁조정위원회에 조정을 신청할 수 있습니다.
-- 이 약관은 대한민국 법을 따르며, 소송은 민사소송법이 정한 법원에서 합니다.
+- 이 약관은 대한민국 법을 따릅니다. 다만 사용자가 사는 나라의 소비자 보호법이 주는 권리는 줄어들지 않습니다. 소송은 민사소송법이 정한 법원에서 합니다.
 
 ## 9. 사업자 정보
 
@@ -83,28 +79,24 @@ title: "이용약관 / Terms of Service"
 
 > The Korean text above is the binding version. This is a plain-English summary for users outside Korea.
 
-**Changes to our terms (December 22, 2026)**
-
-Section 2 changes on December 30, 2026. Creating and editing picture questions and starting a map from the table of contents will be Pro features. You can review picture questions and remove the covers for free. The terms will specify that two panes and document tabs are available on tablets. Prices and existing free features stay the same.
-
-| Before | After |
-|---|---|
-| Text recognition, export, automatic backup, card links, two panes, document tabs, Google Drive sync and the ability to write margin notes | Text recognition, export, automatic backup, card links, **two panes and document tabs on tablets**, Google Drive sync, writing margin notes, **creating and editing picture questions**, and **starting a map from the table of contents** |
-
-**Effective date:** December 18, 2026
+**Effective date:** December 30, 2026
 
 Change notice 2026-12-11: Two panes, document tabs and Google Drive sync were added to the Pro features.
 
 Change notice 2026-12-15: Section 2 now lists Google Drive sync and adds writing margin notes to Pro. Only the change to margin notes is effective December 22, 2026.
 
+Change notice 2026-12-22: Creating and editing picture questions and starting a map from the table of contents were added to Pro, and the terms now specify that two panes and document tabs are available on tablets. Effective December 30, 2026.
+
+Change notice 2026-12-23: Automatic contents, which reads the printed contents pages of a PDF that has no table of contents, was added to Pro. Starting a map from the table of contents stays a Pro feature. Text recognition is now free. Effective December 30, 2026.
+
 - **Who we are.** NoteMap is provided by NoteMap, a business registered in Korea and represented by HYUNWOO KIM ("we"). Installing and using the app means you accept these terms.
-- **Free and Pro.** Reading, highlights, cards, maps, handwriting, review with reminders, and backup are free. The free version allows 5 notebooks and 20 review cards a day, practice included. Pro removes both limits and adds text recognition, export, automatic backup, card links, two panes, document tabs, Google Drive sync and the ability to write margin notes. You can read and delete existing margin notes in the free version too.
+- **Free and Pro.** Reading, highlights, cards, maps, handwriting, text recognition on scanned pages and in pictures, review with reminders, and backup are free. The free version allows 5 notebooks and 20 review cards a day, practice included. Pro removes both limits and adds export, automatic backup, card links, two panes and document tabs on tablets, Google Drive sync, writing margin notes, creating and editing picture questions, starting a map from the table of contents, and automatic contents, which reads the printed contents pages of a PDF that has no table of contents. Opening a document's own table of contents, and any map that already exists, are free. You can read and delete existing margin notes in the free version too. Reviewing picture questions and removing the covers are also free.
 - **Lifetime purchase.** Pro is one lifetime purchase made through Google Play. It is not a subscription, and Pro features need no further payments. Fees for other companies' services are not included. It is tied to the Google account that paid and can't be transferred or sold. "Lifetime" means as long as we provide NoteMap, not your lifetime. If we end NoteMap we give at least 90 days' notice in the app or on the store page. The installed app and the notes on your device stay, but updates and support end.
-- **Ads.** The free version shows an ad at most once a day after you finish a review. When the day's free reviews run out, you can also choose to watch an ad, which adds 10 review cards for that day (once a day). Pro has no ads.
+- **Ads.** The free version shows an ad at most once a day after you finish a review. When the day's free reviews run out, you can also choose to watch an ad if one is available, which adds 10 review cards for that day (once a day). Pro has no ads.
 - **Payment.** Google Play handles payment. We never receive your payment details.
 - **Refunds.** Within 48 hours of buying, ask Google Play for a refund. After that, write to us by email. Under Korean e-commerce law you can also withdraw within 7 days of buying, even if you have used Pro, and email is enough for that. If Pro does not work as advertised, you can withdraw within 3 months of receiving it and within 30 days of learning of the problem. We refund through Google Play within 3 business days and charge no penalty. After a refund, Pro turns off for that account, and your notes stay.
-- **Minors.** The app is for people aged 16 and over. In Korea, people under 19 are minors. If a minor buys without a legal representative's consent, the minor or the representative can cancel the purchase by writing to us, and we refund it.
+- **Minors.** The app is not made for children. If you are under 14, or under the age at which your country lets you agree on your own, use it only with a parent's or guardian's consent. In Korea, people under 19 are minors. If a minor buys without a legal representative's consent, the minor or the representative can cancel the purchase by writing to us, and we refund it.
 - **Your notes.** Documents and notes are stored on your device, and in your own Google Drive if you turn on sync, which is a Pro feature. Google's terms apply to storage in Google Drive. We don't receive them. Back up regularly. We are not liable for data lost on your device without our intent or negligence. Import only documents you may lawfully use.
 - **Changes.** We may change the app. We give 30 days' notice in the app or on the store page before removing a main Pro feature. We give 7 days' notice before changing these terms, and 30 days for changes that are worse for you or significant, on this page and the Google Play store listing.
-- **Disputes.** Write to us first. If that fails you can apply to the Korea Consumer Agency or the Korea Content Dispute Resolution Committee. Korean law applies, and lawsuits go to the courts that Korean civil procedure law names.
+- **Disputes.** Write to us first. If that fails you can apply to the Korea Consumer Agency or the Korea Content Dispute Resolution Committee. Korean law applies, but nothing here takes away rights that consumer law where you live gives you. Lawsuits go to the courts that Korean civil procedure law names.
 - **Seller information.** Business name NoteMap / Representative HYUNWOO KIM / Business registration no. 796-01-04176 / Mail-order business report no. 2026-부산기장-0572 / Report authority Mayor of Gijang-gun, Busan Metropolitan City / Address 802-802, 51 Jeonggwan 1-ro, Jeonggwan-eup, Gijang-gun, Busan, 46008, Republic of Korea / Phone +82-50-6575-2142 / Email notemap9711@gmail.com
