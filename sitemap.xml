@@ -2,12 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://notemap.app/</loc></url>
 <url><loc>https://notemap.app/en/</loc></url>
+<url><loc>https://notemap.app/ja/</loc></url>
 <url><loc>https://notemap.app/pdf-blanks/</loc></url>
 <url><loc>https://notemap.app/en/pdf-blanks/</loc></url>
+<url><loc>https://notemap.app/ja/pdf-blanks/</loc></url>
 <url><loc>https://notemap.app/highlight-mind-map/</loc></url>
 <url><loc>https://notemap.app/en/highlight-mind-map/</loc></url>
+<url><loc>https://notemap.app/ja/highlight-mind-map/</loc></url>
 <url><loc>https://notemap.app/contents-mind-map/</loc></url>
 <url><loc>https://notemap.app/en/contents-mind-map/</loc></url>
+<url><loc>https://notemap.app/ja/contents-mind-map/</loc></url>
 <url><loc>https://notemap.app/privacy.html</loc></url>
 <url><loc>https://notemap.app/terms.html</loc></url>
 <url><loc>https://notemap.app/free-pro.html</loc></url>
