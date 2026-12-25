@@ -11,7 +11,7 @@ NoteMapの有料機能「NoteMap Pro」の販売についての表示です。
 - 販売事業者：HYUNWOO KIM（김현우）
 - 屋号：NoteMap（韓国での登録名：노트맵）
 - 所在地：802-802, 51 Jeonggwan 1-ro, Jeonggwan-eup, Gijang-gun, Busan, 46008, Republic of Korea
-- 電話番号：+82-50-6575-2142
+- 電話番号：ご請求があれば、遅滞なくメールで開示いたします。下記のメールアドレスまでご連絡ください。
 - メールアドレス：notemap9711@gmail.com
 
 ## 価格と支払い
