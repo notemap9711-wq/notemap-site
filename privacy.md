@@ -4,7 +4,7 @@ title: "개인정보처리방침 / Privacy Policy"
 
 # NoteMap 개인정보처리방침
 
-**시행일:** 2026년 12월 23일
+**시행일:** 2026년 12월 25일
 
 변경 공지 2026-12-11: Google Drive 동기화(프로, 켤 때만) 항목이 더해졌습니다.
 
@@ -13,6 +13,8 @@ title: "개인정보처리방침 / Privacy Policy"
 변경 공지 2026-12-23: 1.1.6에서 테이프와 그림 문제의 저장·백업·동기화, 설정 경로와 광고 안내를 반영하고 일본 사용자를 위한 외부 송신 안내를 14항에 추가했습니다.
 
 변경 공지 2026-12-23: 1.1.7에서 책의 목차 페이지를 기기 안에서 읽는 기능(2항)과 Google Play가 알려 주는 나이대의 사용(7항)을 더하고, 동기화가 저장하는 항목에 쪽에 넣은 사진, 기기 번호, 동기화한 시각을 적었습니다. 평점 창이 뜨는 때도 바꿨습니다.
+
+변경 공지 2026-12-25: 1.1.8에서 그림 속 수식을 기기 안에서 읽는 기능과 이 기능을 켤 때 Google Play에서 추가 파일을 받는 것을 더했습니다(2항, 14항).
 
 **운영자:** 노트맵, 김현우  
 **개인정보 보호책임자:** 김현우(대표자), notemap9711@gmail.com, 050-6575-2142
@@ -38,6 +40,7 @@ NoteMap에는 회원 가입이 없습니다. 무료판에는 광고가 나오고
 - **Google Play 결제:** 프로를 살 때 결제는 Google Play가 처리합니다. 운영자는 결제 수단이나 카드 정보를 받지 않습니다. 앱은 Google Play가 알려 주는 구매 상태만 기기에 저장합니다.
 - **ML Kit 글자 인식:** 글자 인식은 인터넷 없이 기기 안에서 이뤄지고, 인식하는 그림과 글자는 보내지 않습니다. 책의 목차 페이지를 읽어 목차를 만드는 일도 기기 안에서 이뤄지고, 만든 목차는 그 기기에만 남습니다. ML Kit은 설치 식별자, 성능 지표, 오류 코드 같은 진단 정보를 HTTPS로 Google에 보낼 수 있습니다. 사용자가 끌 수 없습니다.
   - 국외 이전: 받는 곳 Google LLC(미국, 문의 https://policies.google.com/privacy) / 항목 설치 식별자, 성능 지표, 오류 코드 / 시기 앱을 쓰는 동안 / 방법 HTTPS 전송 / 목적 ML Kit의 성능 측정과 오류 수정 / 보유 기간 Google의 정책에 따름 / 거부 방법 따로 끌 수 없습니다. 앱을 지우면 더 이상 이전되지 않습니다.
+- **수식 읽기:** 설정에서 "수식 읽기"를 켜면 앱이 Google Play에서 추가 파일을 내려받습니다. 이때와 앱을 업데이트할 때 Google Play가 맞는 파일을 주려고 기기 정보와 앱 버전을 처리합니다. 수식은 기기 안에서 읽고, 그림과 읽은 수식은 보내지 않습니다. 설정에서 끌 수 있습니다.
 - **Google 광고(AdMob, 무료판만):** 무료판은 복습을 마친 뒤 하루 한 번까지 광고를 보여 줍니다. 그날 무료 복습을 다 쓴 뒤 볼 수 있는 광고가 있으면 사용자는 하루 한 번 광고를 보고 10장을 더 복습할 수 있습니다. 이를 위해 Google Mobile Ads SDK가 IP 주소(대략적인 위치를 추정할 수 있음), 광고 ID·앱 세트 ID 같은 기기 식별자, 앱 실행·탭·광고 시청 같은 사용 기록, 오류 기록·실행 시간 같은 진단 정보를 HTTPS로 Google에 보냅니다. Google은 이 정보를 광고 제공·측정, 분석, 부정 사용 방지에 씁니다. 문서 내용과 노트는 보내지 않습니다. 프로 구매가 확인되면 앱은 광고를 불러오지 않고 광고 SDK도 시작하지 않으므로, 이 정보를 보내지 않습니다.
   - 국외 이전: 받는 곳 Google LLC(미국, 문의 https://policies.google.com/privacy) / 항목 IP 주소, 광고 ID, 앱 세트 ID, 사용 기록, 진단 정보 / 시기 무료판을 실행할 때와 광고를 준비하거나 보여 줄 때 / 방법 HTTPS 전송 / 목적 광고 제공·측정, 분석, 부정 사용 방지 / 보유 기간 Google의 정책에 따름 / 거부 방법 기기 설정의 '광고'에서 광고 ID를 삭제하거나 맞춤 광고를 끌 수 있습니다. 광고와 이 전송을 모두 없애려면 프로를 씁니다.
 - **광고 동의:** 유럽경제지역·영국 등 법이 요구하는 곳에서는 광고를 불러오기 전에 Google의 동의 화면으로 묻고, 앱의 설정 → 앱 정보 → 광고 개인정보 설정에서 언제든 바꿀 수 있습니다.
@@ -150,6 +153,7 @@ Google Driveの同期をオンにすると、文書やノート、画像など�
 |---|---|---|---|
 | Google LLC（Google Mobile Ads SDK / AdMob） | IPアドレス、広告ID、アプリセットID、アプリの利用状況（起動・タップ・広告の視聴）、診断情報 | 広告の表示・効果測定、分析、不正利用の防止 | 無料版の起動時、広告の準備・表示時。Proの購入を確認した後は送信しません |
 | Google LLC（ML Kit） | インストール識別子、性能指標、エラーコード | 文字認識機能の性能測定と不具合の修正 | アプリの利用中（認識する画像や文字は送信しません） |
+| Google LLC（Google Play 追加機能の配信） | 端末の情報、アプリのバージョン | 端末に合う追加ファイルの配信と更新 | 利用者が「数式の読み取り」をオンにしたとき、その後のアプリの更新時（画像や数式は送信しません） |
 | Google LLC（Google Play 課金） | 購入に必要な情報 | Proの購入と購入状態の確認 | 購入時、購入状態の確認時 |
 | Google LLC（Google Play アプリ内レビュー） | 利用者が入力した評価とレビュー | ストアでの評価とレビューの公開 | 復習の後や本を閉じた後に表示される画面で、利用者が送信したとき |
 | Google LLC（Google Drive） | ノートのデータ（ライブラリ、ハイライト、カード、マップ、手書き、しおり、復習履歴、テープ、画像クイズで隠した範囲、余白メモの文字・手書き・画像）、取り込んだPDF・EPUBファイル、切り取った画像、ページに追加した写真、端末の機種名、アプリが無作為に作成した端末番号、同期日時、削除した項目の番号と削除日時、IPアドレス | 利用者のGoogle Driveへの同期 | 利用者が同期をオンにした場合のみ |
@@ -161,7 +165,7 @@ Google Driveの同期をオンにすると、文書やノート、画像など�
 
 # NoteMap Privacy Policy
 
-**Effective date:** December 23, 2026
+**Effective date:** December 25, 2026
 
 Change notice 2026-12-11: A section on Google Drive sync (Pro, only when you turn it on) was added.
 
@@ -170,6 +174,8 @@ Change notice 2026-12-15: We added details on storing, backing up and syncing ma
 Change notice 2026-12-23: For 1.1.6 we described how tape and picture questions are stored, backed up and synced, updated the settings paths and ad information, and added section 14 on external transfers for users in Japan.
 
 Change notice 2026-12-23: For 1.1.7 we added reading a book’s contents page on the device (section 2) and the use of the age range provided by Google Play (section 7), and listed photos added to pages, the device number and times of syncing among the items sync stores. We also changed when the rating window may appear.
+
+Change notice 2026-12-25: For 1.1.8 we added reading formulas in pictures on the device and the extra files downloaded from Google Play when you turn this on (sections 2 and 14).
 
 **Operator:** NoteMap, HYUNWOO KIM  
 **Privacy officer:** HYUNWOO KIM (representative), notemap9711@gmail.com, +82-50-6575-2142
@@ -195,6 +201,7 @@ Google components in the app may send Google the information they need for the p
 - **Google Play Billing:** Google Play handles payment when you buy Pro. We never receive your payment details. The app keeps on the device only the purchase status Google Play reports (whether you bought Pro).
 - **ML Kit text recognition:** recognition runs offline on the device, and the pictures and text it reads are not sent. Making a table of contents from a book’s contents page also happens on the device, and the result stays on that device. ML Kit may send diagnostic information such as an installation identifier, performance metrics and error codes to Google over HTTPS. You can't turn this off.
   - Overseas transfer: recipient Google LLC (United States, contact via https://policies.google.com/privacy) / data installation identifier, performance metrics, error codes / when you use the app / method HTTPS / purpose to measure ML Kit's performance and fix errors / retention per Google's policy / refusal: this can't be turned off on its own; uninstall the app and nothing more is transferred.
+- **Extract formulas:** if you turn on "Extract formulas" in Settings, the app downloads extra files from Google Play. Then, and when the app updates, Google Play handles device information and the app version to deliver the right files. Formulas are read on the device, and neither the pictures nor the formulas are sent. You can turn this off in Settings.
 - **Google ads (AdMob, free version only):** the free version shows an ad at most once a day after you finish a review. When the day's free reviews run out, you can choose to watch an ad if one is available. This adds 10 cards for that day, once a day. For this the Google Mobile Ads SDK sends Google over HTTPS your IP address (from which a rough location can be estimated), device identifiers such as the advertising ID and app set ID, usage such as app launches, taps and ad views, and diagnostics such as crash logs and launch time. Google uses them to serve and measure ads, for analytics and to prevent fraud. No document content or notes are sent. Once the app has confirmed your Pro purchase, it never loads ads or starts the ads SDK, so none of this is sent.
   - Overseas transfer: recipient Google LLC (United States, contact via https://policies.google.com/privacy) / data IP address, advertising ID, app set ID, usage, diagnostics / when the free version starts and when it prepares or shows an ad / method HTTPS / purpose to serve and measure ads, analytics, fraud prevention / retention per Google's policy / refusal: you can delete the advertising ID or turn off ads personalization under "Ads" in your device settings. To stop ads and this transfer altogether, use Pro.
 - **Ad consent:** where the law requires it, such as the European Economic Area and the UK, Google's consent screen asks before ads load, and you can change your choice any time in the app's Settings → About → Ad privacy settings.
@@ -291,4 +298,4 @@ For users in the European Economic Area and the UK, the following also applies.
 
 ## 14. Users in Japan (external transmission)
 
-For a Japanese summary of the transfers described in sections 1, 2 and 9, see section 14 of the Korean policy above (外部送信について). It covers Google Mobile Ads SDK (free version only), ML Kit diagnostics, Google Play billing, Google Play ratings and reviews (only when you send one), optional Google Drive sync, backups and Crossref (only when you tap the DOI button).
+For a Japanese summary of the transfers described in sections 1, 2 and 9, see section 14 of the Korean policy above (外部送信について). It covers Google Mobile Ads SDK (free version only), ML Kit diagnostics, the extra files from Google Play for Extract formulas, Google Play billing, Google Play ratings and reviews (only when you send one), optional Google Drive sync, backups and Crossref (only when you tap the DOI button).

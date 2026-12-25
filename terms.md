@@ -4,7 +4,7 @@ title: "이용약관 / Terms of Service"
 
 # NoteMap 이용약관
 
-**시행일:** 2026년 12월 30일
+**시행일:** 2027년 1월 1일
 
 변경 공지 2026-12-11: 프로 기능에 두 칸 보기, 문서 탭, Google Drive 동기화가 더해졌습니다.
 
@@ -14,13 +14,15 @@ title: "이용약관 / Terms of Service"
 
 변경 공지 2026-12-23: 목차가 없는 PDF에서 인쇄된 목차 쪽을 읽는 자동 목차를 프로 기능에 추가했습니다. 목차로 맵 시작하기는 계속 프로 기능입니다. 글자 인식은 무료로 바뀌었습니다. 2026년 12월 30일부터 시행합니다.
 
+변경 공지 2026-12-25: 그림 속 수식을 읽어 카드 메모에 넣는 수식 읽기를 프로 기능에 추가했습니다. 카드 메모의 수식을 보고 고치는 것은 무료입니다. 2027년 1월 1일부터 시행합니다.
+
 ## 1. 이 약관에 대해
 
 이 약관은 노트맵(이하 "운영자")이 제공하는 Android 앱 NoteMap(이하 "앱")을 쓰는 조건을 정합니다. 앱을 설치해 쓰면 이 약관에 동의한 것으로 봅니다.
 
 ## 2. 무료 기능과 프로
 
-앱의 읽기, 밑줄, 카드, 맵, 필기, 스캔한 쪽과 그림 속 글자 인식, 복습과 복습 알림, 백업은 무료입니다. 무료판에서는 노트를 5개까지, 복습은 연습을 합쳐 하루 20장까지 쓸 수 있습니다. "프로"에서는 노트 개수와 복습에 제한이 없고, 내보내기, 자동 백업, 카드 잇기, 태블릿에서 쓰는 두 칸 보기와 문서 탭, Google Drive 동기화, 여백 메모 쓰기, 그림 문제 만들기와 고치기, 목차로 맵 시작하기, 목차가 없는 PDF의 인쇄된 목차 쪽을 읽는 자동 목차를 이용할 수 있습니다. 문서에 들어 있는 목차를 여는 것과 이미 만든 맵은 무료입니다. 이미 작성한 여백 메모는 무료판에서도 읽고 지울 수 있습니다. 그림 문제를 복습하거나 가리개를 지우는 것도 무료입니다. 프로에 들어 있는 기능과 가격은 앱의 프로 화면과 Google Play에 표시됩니다.
+앱의 읽기, 밑줄, 카드, 맵, 필기, 스캔한 쪽과 그림 속 글자 인식, 복습과 복습 알림, 백업은 무료입니다. 무료판에서는 노트를 5개까지, 복습은 연습을 합쳐 하루 20장까지 쓸 수 있습니다. "프로"에서는 노트 개수와 복습에 제한이 없고, 내보내기, 자동 백업, 카드 잇기, 태블릿에서 쓰는 두 칸 보기와 문서 탭, Google Drive 동기화, 여백 메모 쓰기, 그림 문제 만들기와 고치기, 목차로 맵 시작하기, 목차가 없는 PDF의 인쇄된 목차 쪽을 읽는 자동 목차, 그림 속 수식 읽기를 이용할 수 있습니다. 문서에 들어 있는 목차를 여는 것과 이미 만든 맵은 무료입니다. 이미 작성한 여백 메모는 무료판에서도 읽고 지울 수 있습니다. 그림 문제를 복습하거나 가리개를 지우는 것, 카드 메모의 수식을 보고 고치는 것도 무료입니다. 프로에 들어 있는 기능과 가격은 앱의 프로 화면과 Google Play에 표시됩니다.
 
 무료판에는 복습을 마친 뒤 하루 한 번까지 광고가 나옵니다. 하루 무료 복습을 다 쓴 뒤 볼 수 있는 광고가 있을 때 사용자가 원해서 광고를 보면, 그날 복습할 수 있는 카드가 10장 늘어납니다(하루 한 번). 프로에는 광고가 없습니다.
 
@@ -79,7 +81,7 @@ title: "이용약관 / Terms of Service"
 
 > The Korean text above is the binding version. This is a plain-English summary for users outside Korea.
 
-**Effective date:** December 30, 2026
+**Effective date:** January 1, 2027
 
 Change notice 2026-12-11: Two panes, document tabs and Google Drive sync were added to the Pro features.
 
@@ -89,8 +91,10 @@ Change notice 2026-12-22: Creating and editing picture questions and starting a 
 
 Change notice 2026-12-23: Automatic contents, which reads the printed contents pages of a PDF that has no table of contents, was added to Pro. Starting a map from the table of contents stays a Pro feature. Text recognition is now free. Effective December 30, 2026.
 
+Change notice 2026-12-25: Formula extraction, which reads a formula in a picture into the card note, was added to Pro. Viewing and editing formulas in card notes is free. Effective January 1, 2027.
+
 - **Who we are.** NoteMap is provided by NoteMap, a business registered in Korea and represented by HYUNWOO KIM ("we"). Installing and using the app means you accept these terms.
-- **Free and Pro.** Reading, highlights, cards, maps, handwriting, text recognition on scanned pages and in pictures, review with reminders, and backup are free. The free version allows 5 notebooks and 20 review cards a day, practice included. Pro removes both limits and adds export, automatic backup, card links, two panes and document tabs on tablets, Google Drive sync, writing margin notes, creating and editing picture questions, starting a map from the table of contents, and automatic contents, which reads the printed contents pages of a PDF that has no table of contents. Opening a document's own table of contents, and any map that already exists, are free. You can read and delete existing margin notes in the free version too. Reviewing picture questions and removing the covers are also free.
+- **Free and Pro.** Reading, highlights, cards, maps, handwriting, text recognition on scanned pages and in pictures, review with reminders, and backup are free. The free version allows 5 notebooks and 20 review cards a day, practice included. Pro removes both limits and adds export, automatic backup, card links, two panes and document tabs on tablets, Google Drive sync, writing margin notes, creating and editing picture questions, starting a map from the table of contents, automatic contents, which reads the printed contents pages of a PDF that has no table of contents, and formula extraction from pictures. Opening a document's own table of contents, and any map that already exists, are free. You can read and delete existing margin notes in the free version too. Reviewing picture questions, removing the covers, and viewing and editing formulas in card notes are also free.
 - **Lifetime purchase.** Pro is one lifetime purchase made through Google Play. It is not a subscription, and Pro features need no further payments. Fees for other companies' services are not included. It is tied to the Google account that paid and can't be transferred or sold. "Lifetime" means as long as we provide NoteMap, not your lifetime. If we end NoteMap we give at least 90 days' notice in the app or on the store page. The installed app and the notes on your device stay, but updates and support end.
 - **Ads.** The free version shows an ad at most once a day after you finish a review. When the day's free reviews run out, you can also choose to watch an ad if one is available, which adds 10 review cards for that day (once a day). Pro has no ads.
 - **Payment.** Google Play handles payment. We never receive your payment details.
