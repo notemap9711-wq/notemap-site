@@ -4,7 +4,7 @@ title: "개인정보처리방침 / Privacy Policy"
 
 # NoteMap 개인정보처리방침
 
-**시행일:** 2026년 12월 25일
+**시행일:** 2027년 1월 1일
 
 변경 공지 2026-12-11: Google Drive 동기화(프로, 켤 때만) 항목이 더해졌습니다.
 
@@ -16,6 +16,8 @@ title: "개인정보처리방침 / Privacy Policy"
 
 변경 공지 2026-12-25: 1.1.8에서 그림 속 수식을 기기 안에서 읽는 기능과 이 기능을 켤 때 Google Play에서 추가 파일을 받는 것을 더했습니다(2항, 14항).
 
+변경 공지 2027-01-01: 1.2.0에서 동기화가 저장하는 항목에 넣은 빈 쪽과 지운 쪽의 기록을 더했습니다. 이 기록은 백업과 Android 자동 백업에도 포함됩니다(1항, 2항, 14항).
+
 **운영자:** 노트맵, 김현우  
 **개인정보 보호책임자:** 김현우(대표자), notemap9711@gmail.com, 050-6575-2142
 
@@ -23,11 +25,11 @@ title: "개인정보처리방침 / Privacy Policy"
 
 NoteMap에는 회원 가입이 없습니다. 무료판에는 광고가 나오고, 프로에는 광고가 없습니다(2항). 운영자는 서버를 두지 않으며, 사용자의 문서와 노트를 받지 않습니다. 프로의 Google Drive 동기화를 켜면 노트와 문서가 사용자의 Google Drive에도 저장됩니다(아래 목록). 이때도 운영자는 그 데이터를 받지 않습니다. 운영자가 받는 개인정보는 문의 메일뿐입니다(3항).
 
-- **문서와 노트:** 가져온 PDF·EPUB, 서재, 밑줄, 카드, 맵, 필기, 책갈피, 복습 기록, 발췌 그림, 쪽에 넣은 사진, 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림은 사용자의 기기 안에 저장됩니다. 동기화를 켜면 아래 Google Drive 항목대로 Drive에도 저장됩니다.
-- **백업:** 앱의 백업 파일과 자동 백업에는 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림도 포함됩니다. 백업 파일과 자동 백업은 사용자가 고른 곳(기기, SD카드, 클라우드 앱 등)에 저장됩니다. 그곳의 정보 처리는 그 서비스의 정책을 따릅니다.
-- **Android 자동 백업:** 기기에서 Google 백업이 켜져 있으면 Android가 앱의 노트 데이터베이스와 설정을 사용자의 Google 계정에 백업할 수 있습니다. 테이프, 그림 문제의 가리개 위치, 여백 메모의 글과 손글씨는 포함되며 문서 파일과 그림은 제외됩니다. Android 9 이상이고 화면 잠금을 쓰는 기기에서는 이 백업이 화면 잠금으로 암호화되어 운영자가 볼 수 없습니다.
-- **Google Drive 동기화(프로, 켤 때만):** 사용자가 설정 → 백업과 동기화 → Google Drive 동기화에서 Google 계정으로 로그인하고 Google 동의 화면에서 허락한 뒤 동기화를 켜면, 앱은 노트 데이터(서재, 밑줄, 카드, 맵, 필기, 책갈피, 복습 기록, 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림), 가져온 PDF·EPUB 파일, 발췌 그림, 쪽에 넣은 사진, 기기 모델명(다른 기기의 목록에 보이도록), 앱이 무작위로 만든 기기 번호, 동기화한 시각, 지운 항목의 번호와 지운 시각을 사용자의 Google Drive에 있는 이 앱 전용 숨은 폴더에 HTTPS로 올리고, 같은 계정으로 로그인한 다른 기기에서 내려받습니다. 앱은 이 폴더만 읽고 쓸 수 있고 Drive의 다른 파일은 볼 수 없습니다. 로그인은 Google이 처리하며 앱은 이메일 주소나 비밀번호를 받지 않습니다. 운영자는 이 데이터를 받거나 볼 수 없습니다. 저장된 데이터는 사용자의 Drive 저장 용량을 쓰고, 그 처리는 Google 서비스 약관(https://policies.google.com/terms)과 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다. 동기화는 기본으로 꺼져 있습니다. 동기화를 켜면 기본적으로 데이터가 차감되지 않는 Wi-Fi 같은 연결에서만 동기화합니다. 기기에서 모바일 데이터나 핫스팟을 데이터가 차감되는 연결로 인식하면 동기화를 미룹니다. 설정에서 "모바일 데이터로도 동기화"를 켜면 이런 연결에서도 동기화합니다. 이 설정은 해당 기기에만 저장됩니다. 이 설정이 꺼져 있으면 모바일 데이터나 핫스팟에서 "지금 동기화"를 누를 때 먼저 허락을 구합니다. 허락하면 이번 한 번만 동기화합니다. 데이터 요금이 나올 수 있습니다.
-  - 국외 이전: 받는 곳 Google LLC(미국 등, 문의 https://policies.google.com/privacy) / 항목 노트 데이터, 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림, 가져온 PDF·EPUB 파일, 발췌 그림, 쪽에 넣은 사진, 기기 모델명, 무작위 기기 번호, 동기화한 시각, 지운 항목의 번호와 지운 시각, IP 주소 / 시기 동기화를 켜고 동기화가 돌 때 / 방법 HTTPS 전송 / 목적 기기 사이 동기화 / 보유 기간 사용자가 지울 때까지(4항) / 거부 방법 동기화를 켜지 않거나 끄면 이전되지 않습니다.
+- **문서와 노트:** 가져온 PDF·EPUB, 서재, 밑줄, 카드, 맵, 필기, 책갈피, 복습 기록, 발췌 그림, 쪽에 넣은 사진, 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림, 넣은 빈 쪽과 지운 쪽의 기록은 사용자의 기기 안에 저장됩니다. 동기화를 켜면 아래 Google Drive 항목대로 Drive에도 저장됩니다.
+- **백업:** 앱의 백업 파일과 자동 백업에는 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림, 넣은 빈 쪽과 지운 쪽의 기록도 포함됩니다. 백업 파일과 자동 백업은 사용자가 고른 곳(기기, SD카드, 클라우드 앱 등)에 저장됩니다. 그곳의 정보 처리는 그 서비스의 정책을 따릅니다.
+- **Android 자동 백업:** 기기에서 Google 백업이 켜져 있으면 Android가 앱의 노트 데이터베이스와 설정을 사용자의 Google 계정에 백업할 수 있습니다. 테이프, 그림 문제의 가리개 위치, 여백 메모의 글과 손글씨, 넣은 빈 쪽과 지운 쪽의 기록은 포함되며 문서 파일과 그림은 제외됩니다. Android 9 이상이고 화면 잠금을 쓰는 기기에서는 이 백업이 화면 잠금으로 암호화되어 운영자가 볼 수 없습니다.
+- **Google Drive 동기화(프로, 켤 때만):** 사용자가 설정 → 백업과 동기화 → Google Drive 동기화에서 Google 계정으로 로그인하고 Google 동의 화면에서 허락한 뒤 동기화를 켜면, 앱은 노트 데이터(서재, 밑줄, 카드, 맵, 필기, 책갈피, 복습 기록, 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림, 넣은 빈 쪽과 지운 쪽의 기록), 가져온 PDF·EPUB 파일, 발췌 그림, 쪽에 넣은 사진, 기기 모델명(다른 기기의 목록에 보이도록), 앱이 무작위로 만든 기기 번호, 동기화한 시각, 지운 항목의 번호와 지운 시각을 사용자의 Google Drive에 있는 이 앱 전용 숨은 폴더에 HTTPS로 올리고, 같은 계정으로 로그인한 다른 기기에서 내려받습니다. 앱은 이 폴더만 읽고 쓸 수 있고 Drive의 다른 파일은 볼 수 없습니다. 로그인은 Google이 처리하며 앱은 이메일 주소나 비밀번호를 받지 않습니다. 운영자는 이 데이터를 받거나 볼 수 없습니다. 저장된 데이터는 사용자의 Drive 저장 용량을 쓰고, 그 처리는 Google 서비스 약관(https://policies.google.com/terms)과 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다. 동기화는 기본으로 꺼져 있습니다. 동기화를 켜면 기본적으로 데이터가 차감되지 않는 Wi-Fi 같은 연결에서만 동기화합니다. 기기에서 모바일 데이터나 핫스팟을 데이터가 차감되는 연결로 인식하면 동기화를 미룹니다. 설정에서 "모바일 데이터로도 동기화"를 켜면 이런 연결에서도 동기화합니다. 이 설정은 해당 기기에만 저장됩니다. 이 설정이 꺼져 있으면 모바일 데이터나 핫스팟에서 "지금 동기화"를 누를 때 먼저 허락을 구합니다. 허락하면 이번 한 번만 동기화합니다. 데이터 요금이 나올 수 있습니다.
+  - 국외 이전: 받는 곳 Google LLC(미국 등, 문의 https://policies.google.com/privacy) / 항목 노트 데이터, 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림, 넣은 빈 쪽과 지운 쪽의 기록, 가져온 PDF·EPUB 파일, 발췌 그림, 쪽에 넣은 사진, 기기 모델명, 무작위 기기 번호, 동기화한 시각, 지운 항목의 번호와 지운 시각, IP 주소 / 시기 동기화를 켜고 동기화가 돌 때 / 방법 HTTPS 전송 / 목적 기기 사이 동기화 / 보유 기간 사용자가 지울 때까지(4항) / 거부 방법 동기화를 켜지 않거나 끄면 이전되지 않습니다.
 - **오류 기록:** 앱이 멈추면 그 원인을 기기 안에 기록합니다. 이 기록은 사용자가 직접 복사해 보내지 않는 한 기기 밖으로 나가지 않습니다. 무료판 광고 SDK가 보내는 진단 정보는 2항에 적었습니다.
 - **DOI 서지 가져오기:** 서지 정보 화면에서 "DOI로 정확한 서지 가져오기"를 누를 때만, 그 논문의 DOI 하나를 Crossref(api.crossref.org, 미국의 비영리 서지 서비스)에 HTTPS로 보내 공개된 서지 정보를 받습니다. 이때 Crossref는 인터넷 연결의 특성상 기기의 IP 주소도 받습니다. 문서 내용이나 노트는 보내지 않습니다. Crossref의 처리는 Crossref 개인정보처리방침(https://www.crossref.org/operations-and-sustainability/privacy/)을 따릅니다.
   - 국외 이전: 받는 곳 Crossref(미국, 연락처 https://www.crossref.org/contact/) / 항목 DOI, IP 주소 / 시기 사용자가 버튼을 누를 때 / 방법 HTTPS 전송 / 목적 서지 정보 조회 / 보유 기간 Crossref의 정책에 따름 / 거부 방법 버튼을 누르지 않으면 이전되지 않습니다.
@@ -36,7 +38,7 @@ NoteMap에는 회원 가입이 없습니다. 무료판에는 광고가 나오고
 
 앱에 포함된 Google 기능은 아래 목적에 필요한 정보를 Google에 보낼 수 있습니다.
 
-- **Google Drive 동기화:** 동기화를 켜면 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림을 포함한 노트 데이터가 사용자의 Google Drive에 저장됩니다. 전송 항목과 방법은 1항에 적었습니다.
+- **Google Drive 동기화:** 동기화를 켜면 테이프, 그림 문제의 가리개, 여백 메모의 글·손글씨·그림, 넣은 빈 쪽과 지운 쪽의 기록을 포함한 노트 데이터가 사용자의 Google Drive에 저장됩니다. 전송 항목과 방법은 1항에 적었습니다.
 - **Google Play 결제:** 프로를 살 때 결제는 Google Play가 처리합니다. 운영자는 결제 수단이나 카드 정보를 받지 않습니다. 앱은 Google Play가 알려 주는 구매 상태만 기기에 저장합니다.
 - **ML Kit 글자 인식:** 글자 인식은 인터넷 없이 기기 안에서 이뤄지고, 인식하는 그림과 글자는 보내지 않습니다. 책의 목차 페이지를 읽어 목차를 만드는 일도 기기 안에서 이뤄지고, 만든 목차는 그 기기에만 남습니다. ML Kit은 설치 식별자, 성능 지표, 오류 코드 같은 진단 정보를 HTTPS로 Google에 보낼 수 있습니다. 사용자가 끌 수 없습니다.
   - 국외 이전: 받는 곳 Google LLC(미국, 문의 https://policies.google.com/privacy) / 항목 설치 식별자, 성능 지표, 오류 코드 / 시기 앱을 쓰는 동안 / 방법 HTTPS 전송 / 목적 ML Kit의 성능 측정과 오류 수정 / 보유 기간 Google의 정책에 따름 / 거부 방법 따로 끌 수 없습니다. 앱을 지우면 더 이상 이전되지 않습니다.
@@ -156,7 +158,7 @@ Google Driveの同期をオンにすると、文書やノート、画像など�
 | Google LLC（Google Play 追加機能の配信） | 端末の情報、アプリのバージョン | 端末に合う追加ファイルの配信と更新 | 利用者が「数式の読み取り」をオンにしたとき、その後のアプリの更新時（画像や数式は送信しません） |
 | Google LLC（Google Play 課金） | 購入に必要な情報 | Proの購入と購入状態の確認 | 購入時、購入状態の確認時 |
 | Google LLC（Google Play アプリ内レビュー） | 利用者が入力した評価とレビュー | ストアでの評価とレビューの公開 | 復習の後や本を閉じた後に表示される画面で、利用者が送信したとき |
-| Google LLC（Google Drive） | ノートのデータ（ライブラリ、ハイライト、カード、マップ、手書き、しおり、復習履歴、テープ、画像クイズで隠した範囲、余白メモの文字・手書き・画像）、取り込んだPDF・EPUBファイル、切り取った画像、ページに追加した写真、端末の機種名、アプリが無作為に作成した端末番号、同期日時、削除した項目の番号と削除日時、IPアドレス | 利用者のGoogle Driveへの同期 | 利用者が同期をオンにした場合のみ |
+| Google LLC（Google Drive） | ノートのデータ（ライブラリ、ハイライト、カード、マップ、手書き、しおり、復習履歴、テープ、画像クイズで隠した範囲、余白メモの文字・手書き・画像、追加した空白ページと削除したページの記録）、取り込んだPDF・EPUBファイル、切り取った画像、ページに追加した写真、端末の機種名、アプリが無作為に作成した端末番号、同期日時、削除した項目の番号と削除日時、IPアドレス | 利用者のGoogle Driveへの同期 | 利用者が同期をオンにした場合のみ |
 | Crossref（米国） | DOI、IPアドレス | 論文の書誌情報の取得 | 利用者がDOIボタンを押した場合のみ |
 
 広告IDは端末の設定（「広告」）で削除したり、パーソナライズ広告をオフにしたりできます。Googleの情報の取り扱いは、Googleのプライバシーポリシー（https://policies.google.com/privacy）をご確認ください。
@@ -165,7 +167,7 @@ Google Driveの同期をオンにすると、文書やノート、画像など�
 
 # NoteMap Privacy Policy
 
-**Effective date:** December 25, 2026
+**Effective date:** January 1, 2027
 
 Change notice 2026-12-11: A section on Google Drive sync (Pro, only when you turn it on) was added.
 
@@ -177,6 +179,8 @@ Change notice 2026-12-23: For 1.1.7 we added reading a book’s contents page on
 
 Change notice 2026-12-25: For 1.1.8 we added reading formulas in pictures on the device and the extra files downloaded from Google Play when you turn this on (sections 2 and 14).
 
+Change notice 2027-01-01: For 1.2.0 we added the record of blank pages you add and pages you remove to the items sync stores. Backups and Android Auto Backup also include this record (sections 1, 2 and 14).
+
 **Operator:** NoteMap, HYUNWOO KIM  
 **Privacy officer:** HYUNWOO KIM (representative), notemap9711@gmail.com, +82-50-6575-2142
 
@@ -184,11 +188,11 @@ Change notice 2026-12-25: For 1.1.8 we added reading formulas in pictures on the
 
 NoteMap doesn't need an account. The free version shows ads; Pro has none (section 2). We run no server and never receive your documents or notes. If you turn on Google Drive sync (Pro), they are also stored in your own Google Drive (see the list below), and we still don't receive them. The only personal data we receive is support email (section 3).
 
-- **Documents and notes:** imported PDFs and EPUBs, library, highlights, cards, maps, handwriting, bookmarks, review history, excerpt pictures, photos you add to pages, tape, covers for picture questions and the text, handwriting and pictures in margin notes are stored on your device. If you turn on sync, they are also stored in your Drive, as in the Google Drive item below.
-- **Backups:** the app's backup files and automatic backups include tape, covers for picture questions and the text, handwriting and pictures in margin notes. They are saved where you choose (the device, an SD card, a cloud app). The place you choose applies its own policy to what it stores.
-- **Android Auto Backup:** if Google backup is on for your device, Android may back up the app's notes database and settings to your Google account. This includes tape, the positions of covers for picture questions, and text and handwriting in margin notes. It excludes document files and pictures. On Android 9 and later, with a screen lock set, the backup is encrypted with that lock, and we can't see it.
-- **Google Drive sync (Pro, only when you turn it on):** when you sign in with your Google account under Settings → Backup and sync → Google Drive sync, allow access on Google's consent screen and turn sync on, the app uploads your notes data (library, highlights, cards, maps, handwriting, bookmarks, review history, tape, covers for picture questions, and the text, handwriting and pictures in margin notes), the PDF and EPUB files you imported, excerpt pictures, photos you add to pages, your device model (shown in the list of your devices), a random device number made by the app, the times of syncing, and the numbers and times of removed items over HTTPS to a hidden folder in your Google Drive that only this app can use, and downloads them on your other devices signed in with the same account. The app can read and write only that folder, not your other Drive files. Google handles the sign-in; the app doesn't receive your email address or password. We can't receive or see this data. It uses your Drive storage, and Google's Terms of Service (https://policies.google.com/terms) and Privacy Policy (https://policies.google.com/privacy) apply to it. Sync is off by default. When you turn it on, the default is to sync only on connections that do not count against your data plan, such as Wi-Fi. On mobile data or a hotspot, sync waits if your device says the connection counts against your plan. To allow sync on these connections, turn on "Sync over mobile data" in Settings. This choice stays on this device. If you leave it off and tap "Sync now" on one of these connections, the app asks for permission first. If you agree, the app syncs that one time. Data charges may apply.
-  - Overseas transfer: recipient Google LLC (United States and other countries, contact https://policies.google.com/privacy) / data notes data, tape, covers for picture questions, text, handwriting and pictures in margin notes, imported PDF and EPUB files, excerpt pictures, photos you add to pages, device model, random device number, times of syncing, numbers and times of removed items, IP address / when sync is on and runs / method HTTPS / purpose to sync between your devices / retention until you delete it (section 4) / refusal: if you don't turn sync on, or turn it off, nothing is transferred.
+- **Documents and notes:** imported PDFs and EPUBs, library, highlights, cards, maps, handwriting, bookmarks, review history, excerpt pictures, photos you add to pages, tape, covers for picture questions, the text, handwriting and pictures in margin notes, and the record of blank pages you add and pages you remove are stored on your device. If you turn on sync, they are also stored in your Drive, as in the Google Drive item below.
+- **Backups:** the app's backup files and automatic backups include tape, covers for picture questions, the text, handwriting and pictures in margin notes, and the record of blank pages you add and pages you remove. They are saved where you choose (the device, an SD card, a cloud app). The place you choose applies its own policy to what it stores.
+- **Android Auto Backup:** if Google backup is on for your device, Android may back up the app's notes database and settings to your Google account. This includes tape, the positions of covers for picture questions, text and handwriting in margin notes, and the record of blank pages you add and pages you remove. It excludes document files and pictures. On Android 9 and later, with a screen lock set, the backup is encrypted with that lock, and we can't see it.
+- **Google Drive sync (Pro, only when you turn it on):** when you sign in with your Google account under Settings → Backup and sync → Google Drive sync, allow access on Google's consent screen and turn sync on, the app uploads your notes data (library, highlights, cards, maps, handwriting, bookmarks, review history, tape, covers for picture questions, the text, handwriting and pictures in margin notes, and the record of blank pages you add and pages you remove), the PDF and EPUB files you imported, excerpt pictures, photos you add to pages, your device model (shown in the list of your devices), a random device number made by the app, the times of syncing, and the numbers and times of removed items over HTTPS to a hidden folder in your Google Drive that only this app can use, and downloads them on your other devices signed in with the same account. The app can read and write only that folder, not your other Drive files. Google handles the sign-in; the app doesn't receive your email address or password. We can't receive or see this data. It uses your Drive storage, and Google's Terms of Service (https://policies.google.com/terms) and Privacy Policy (https://policies.google.com/privacy) apply to it. Sync is off by default. When you turn it on, the default is to sync only on connections that do not count against your data plan, such as Wi-Fi. On mobile data or a hotspot, sync waits if your device says the connection counts against your plan. To allow sync on these connections, turn on "Sync over mobile data" in Settings. This choice stays on this device. If you leave it off and tap "Sync now" on one of these connections, the app asks for permission first. If you agree, the app syncs that one time. Data charges may apply.
+  - Overseas transfer: recipient Google LLC (United States and other countries, contact https://policies.google.com/privacy) / data notes data, tape, covers for picture questions, text, handwriting and pictures in margin notes, the record of blank pages you add and pages you remove, imported PDF and EPUB files, excerpt pictures, photos you add to pages, device model, random device number, times of syncing, numbers and times of removed items, IP address / when sync is on and runs / method HTTPS / purpose to sync between your devices / retention until you delete it (section 4) / refusal: if you don't turn sync on, or turn it off, nothing is transferred.
 - **Crash records:** if the app crashes, it saves a record of the cause on the device. That record leaves the device only if you copy and send it yourself. Diagnostics the free version's ads SDK sends are in section 2.
 - **DOI reference lookup:** only when you tap "Get the exact reference by DOI" in the citation screen, that paper's DOI alone is sent over HTTPS to Crossref (api.crossref.org, a non-profit reference service in the United States) to fetch its public reference details. As with any internet request, Crossref also receives your device's IP address. No document content or notes are sent, and nothing is sent unless you tap it. Crossref's privacy policy (https://www.crossref.org/operations-and-sustainability/privacy/) applies there.
   - Overseas transfer: recipient Crossref (United States, contact https://www.crossref.org/contact/) / data DOI and IP address / when you tap the button / method HTTPS / purpose to look up reference details / retention per Crossref's policy / refusal: don't tap the button and nothing is transferred.
@@ -197,7 +201,7 @@ NoteMap doesn't need an account. The free version shows ads; Pro has none (secti
 
 Google components in the app may send Google the information they need for the purposes below.
 
-- **Google Drive sync:** if you turn on sync, Google Drive stores your notes data, including tape, covers for picture questions and the text, handwriting and pictures in margin notes. Section 1 describes what the app sends and how.
+- **Google Drive sync:** if you turn on sync, Google Drive stores your notes data, including tape, covers for picture questions, the text, handwriting and pictures in margin notes, and the record of blank pages you add and pages you remove. Section 1 describes what the app sends and how.
 - **Google Play Billing:** Google Play handles payment when you buy Pro. We never receive your payment details. The app keeps on the device only the purchase status Google Play reports (whether you bought Pro).
 - **ML Kit text recognition:** recognition runs offline on the device, and the pictures and text it reads are not sent. Making a table of contents from a book’s contents page also happens on the device, and the result stays on that device. ML Kit may send diagnostic information such as an installation identifier, performance metrics and error codes to Google over HTTPS. You can't turn this off.
   - Overseas transfer: recipient Google LLC (United States, contact via https://policies.google.com/privacy) / data installation identifier, performance metrics, error codes / when you use the app / method HTTPS / purpose to measure ML Kit's performance and fix errors / retention per Google's policy / refusal: this can't be turned off on its own; uninstall the app and nothing more is transferred.
